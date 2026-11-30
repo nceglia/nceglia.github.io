@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "scholar": {
     "id": "2GJlykYAAAAJ",
-    "citations": 6848,
-    "h_index": 26,
+    "citations": 7195,
+    "h_index": 27,
     "i10_index": 30
   },
   "papers": {
     "tcri": 2,
-    "genevector": 6,
-    "neoantigen-prime": 405,
-    "ovarian-evasion": 396,
-    "circadiomics": 57
+    "genevector": 8,
+    "neoantigen-prime": 468,
+    "ovarian-evasion": 419,
+    "circadiomics": 58
   },
   "github": {
-    "nceglia/tcri": 15,
+    "nceglia/tcri": 16,
     "nceglia/genevector": 38
   },
   "pypi": {
-    "genevector": 47
+    "genevector": 80
   }
 }
