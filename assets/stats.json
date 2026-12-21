@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "scholar": {
     "id": "2GJlykYAAAAJ",
     "citations": 7242,
@@ -14,10 +14,10 @@
     "circadiomics": 59
   },
   "github": {
-    "nceglia/tcri": 17,
+    "nceglia/tcri": 18,
     "nceglia/genevector": 38
   },
   "pypi": {
-    "genevector": 125
+    "genevector": 147
   }
 }
